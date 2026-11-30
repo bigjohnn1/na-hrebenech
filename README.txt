@@ -14,18 +14,18 @@ Kde najít požadované komponenty
 Logo a menu (6 položek s ikonami)   všechny stránky, hlavička
 Carousel                            index.html, pod logem a menu
 Breadcrumb                          všechny podstránky
-Formulář (16 polí, input groups)    akce.html
+Formulář (přes 10 polí, input groups) akce.html
 DataTable (69 záznamů)              denik.html
 Tlačítka a odkazy různých stylů     index.html, akce.html, vybava.html
-Modální okna                        index.html (Co s sebou), denik.html (detail túry), galerie.html (fotka)
+Modální okno                        index.html (Co s sebou)
 Taby (5 záložek)                    pohori.html
-Další komponenty                    accordion, cards, list group, badge, progress, alert, toast, validace formuláře
+Další komponenty                    accordion, cards, list group, badge, progress, alert
 
 Struktura
 ---------
 index.html, denik.html, pohori.html, vybava.html, galerie.html, akce.html
 css/style.css     vlastní styly nad Bootstrapem
-js/main.js        DataTables, plnění modálních oken, validace formuláře
+js/main.js        inicializace DataTables a obsluha ukázkové přihlášky
 img/              fotografie (Wikimedia Commons, autoři a licence v galerie.html)
 img/thumbs/       zmenšeniny pro galerii
 wireframe/        wireframe a popis

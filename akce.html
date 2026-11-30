@@ -92,37 +92,33 @@
       <div class="row justify-content-center">
         <div class="col-lg-9">
           <h2 id="prihlaska" class="section-title">Přihláška</h2>
-          <p>Vyplňte, prosím, všechna povinná pole označená hvězdičkou. Údaje použiju jen k domluvě na akci a po jejím konci je smažu.</p>
+          <p>Ukázková přihláška. Vyplňte povinná pole označená hvězdičkou.</p>
 
-          <form id="signupForm" class="needs-validation" novalidate>
+          <form id="signupForm">
             <fieldset>
               <legend>Kontaktní údaje</legend>
               <div class="row g-3">
                 <div class="col-md-6">
                   <label for="firstName" class="form-label">Jméno *</label>
                   <input type="text" class="form-control" id="firstName" name="firstName" autocomplete="given-name" required>
-                  <div class="invalid-feedback">Vyplňte jméno.</div>
                 </div>
                 <div class="col-md-6">
                   <label for="lastName" class="form-label">Příjmení *</label>
                   <input type="text" class="form-control" id="lastName" name="lastName" autocomplete="family-name" required>
-                  <div class="invalid-feedback">Vyplňte příjmení.</div>
                 </div>
                 <div class="col-md-6">
                   <label for="email" class="form-label">E-mail *</label>
-                  <div class="input-group has-validation">
+                  <div class="input-group">
                     <span class="input-group-text"><i class="bi bi-envelope" aria-hidden="true"></i></span>
                     <input type="email" class="form-control" id="email" name="email" autocomplete="email" aria-describedby="emailHelp" required>
-                    <div class="invalid-feedback">Zadejte platný e-mail.</div>
                   </div>
                   <div id="emailHelp" class="form-text">Sem pošlu podrobnosti o srazu.</div>
                 </div>
                 <div class="col-md-6">
                   <label for="phone" class="form-label">Telefon *</label>
-                  <div class="input-group has-validation">
+                  <div class="input-group">
                     <span class="input-group-text">+420</span>
                     <input type="tel" class="form-control" id="phone" name="phone" autocomplete="tel-national" inputmode="tel" pattern="[0-9 ]{9,11}" placeholder="777 123 456" aria-describedby="phoneHelp" required>
-                    <div class="invalid-feedback">Zadejte devítimístné číslo.</div>
                   </div>
                   <div id="phoneHelp" class="form-text">Pro případ, že se na trase rozdělíme.</div>
                 </div>
@@ -134,7 +130,6 @@
                   <label for="birthYear" class="form-label">Rok narození *</label>
                   <input type="number" class="form-control" id="birthYear" name="birthYear" min="1930" max="2012" required aria-describedby="birthHelp">
                   <div id="birthHelp" class="form-text">Mladší 14 let jen s doprovodem dospělého.</div>
-                  <div class="invalid-feedback">Zadejte rok mezi 1930 a 2012.</div>
                 </div>
               </div>
             </fieldset>
@@ -151,7 +146,6 @@
                     <option value="2026-12-05">so 5. 12. 2026 – Krkonoše (12 km)</option>
                     <option value="2027-01-16">so 16. 1. 2027 – Lužické hory (10 km)</option>
                   </select>
-                  <div class="invalid-feedback">Vyberte termín.</div>
                 </div>
                 <div class="col-md-4">
                   <label for="people" class="form-label">Počet osob</label>
@@ -176,7 +170,6 @@
                     <div class="form-check">
                       <input class="form-check-input" type="radio" name="experience" id="exp3" value="pravidelne" required>
                       <label class="form-check-label" for="exp3">Chodím pravidelně, i v zimě</label>
-                      <div class="invalid-feedback">Vyberte jednu možnost.</div>
                     </div>
                   </div>
                 </div>
@@ -237,7 +230,6 @@
               <div class="form-check mb-4">
                 <input class="form-check-input" type="checkbox" id="rules" name="rules" required>
                 <label class="form-check-label" for="rules">Beru na vědomí, že jdu na vlastní odpovědnost a trasu zvládnu *</label>
-                <div class="invalid-feedback">Bez souhlasu se přihlásit nelze.</div>
               </div>
             </fieldset>
 
@@ -245,19 +237,9 @@
               <button type="submit" class="btn btn-primary px-4"><i class="bi bi-floppy me-1" aria-hidden="true"></i> Uložit</button>
               <button type="reset" class="btn btn-outline-danger"><i class="bi bi-x-lg me-1" aria-hidden="true"></i> Vymazat formulář</button>
             </div>
+            <div id="signupStatus" class="mt-2 text-success" role="status"></div>
           </form>
         </div>
-      </div>
-    </div>
-
-    <div class="toast-container position-fixed bottom-0 end-0 p-3">
-      <div id="savedToast" class="toast" role="status" aria-live="polite" aria-atomic="true">
-        <div class="toast-header">
-          <i class="bi bi-check-circle-fill text-success me-2" aria-hidden="true"></i>
-          <strong class="me-auto">Přihláška uložena</strong>
-          <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Zavřít"></button>
-        </div>
-        <div class="toast-body">Díky! Podrobnosti pošlu e-mailem nejpozději týden před akcí.</div>
       </div>
     </div>
   </main>
